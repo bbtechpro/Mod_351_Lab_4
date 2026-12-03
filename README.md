@@ -46,3 +46,76 @@ This will showcase your understanding of raising and catching exceptions.
 
 Submission
 Submit all required scripts: basic_functions.py, calc_with_functions.py, tuples_dicts.py, data_processing.py, and exception_demo.py via a link to a single GitHub repository containing all the files.. Provide sample outputs and any notes on what you learned in each part, especially noting how exceptions were caught and handled. Ensure all code is well-commented to explain functions, parameters, return values, and exception handling.
+
+Output results:
+
+_Lab_4/basic_functions.py
+Greeting Examples:
+Hello, Billy! Welcome!
+Hello! Welcome!
+
+Addition Example:
+The sum of 10 and 15 is: 25
+
+Even or Odd Examples:
+4 is even: True
+7 is even: False
+
+_Lab_4/calc_with_functions.py
+Simple Calculator
+Enter the first number: 5
+Enter the second number: 7
+Choose an operation (+, -, *, /): +
+Result: 12.0
+
+Enter the first number: 5
+Enter the second number: 7
+Choose an operation (+, -, *, /): -
+Result: -2.0
+
+Enter the first number: 5
+Enter the second number: 7
+Choose an operation (+, -, *, /): *
+Result: 35.0
+
+Enter the first number: 35
+Enter the second number: 7
+Choose an operation (+, -, *, /): /
+Result: 5.0
+
+_Lab_4/tuples_dicts.py
+First month: January
+Last month: December
+Tuples are immutable, error: 'tuple' object does not support item assignment
+
+All students and grades:
+{'Alice': 90, 'Bob': 85, 'Charlie': 78, 'David': 92, 'Emily': 88}
+
+Updated student entry:
+Bob: 95
+
+Student Grades:
+Alice: 90
+Bob: 95
+Charlie: 78
+David: 92
+Emily: 88
+
+_Lab_4/data_processing.py
+Course Grade Averages:
+----------------------
+The average grade for Math is 85.2
+The average grade for Science is 91.2
+The average grade for History is 81.2
+Warning: Cannot calculate the average of an empty grade tuple.
+The average grade for English could not be calculated.
+
+_Lab_4/exception_demo.py
+Result: 5.0
+Division operation completed
+
+Error: Cannot divide by zero
+Division operation completed
+
+An unexpected error occurred: invalid literal for int() with base 10: 'hello'
+Done
